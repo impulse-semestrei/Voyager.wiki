@@ -95,5 +95,5 @@
 
 # Resultado
 - Minuta
-- "To Do List" 
+- To Do List 
 - Burndown Chart actualizado
