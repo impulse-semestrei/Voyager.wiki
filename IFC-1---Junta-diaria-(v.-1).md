@@ -32,7 +32,6 @@
                 1) Revisar estado del proyecto
             </td>
             <td>
-              
                 <ul>
                     <li>Revisar Timelog y Burndown Chart Individual</li>
                     <li>Preparar presentación de Stand Up (5 min Max.)</li>
@@ -67,7 +66,6 @@
                 3) Actualizar progreso
             </td>
             <td>
-                
                 <ul>
                     <li>Actualizar "To Do List"</li>
                     <li>Revisar riesgos</li>
@@ -83,7 +81,6 @@
                 4) Cierre de la junta
             </td>
             <td>
-           
                 <ul>
                     <li>Conclusión final (30 seg)</li>
                     <li>Felicitar/Corregir (T.L)</li>
