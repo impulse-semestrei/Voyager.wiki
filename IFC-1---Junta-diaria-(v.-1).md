@@ -47,7 +47,6 @@
                 2) "Stand Up" de progreso individual
             </td>
             <td>
-            
                 <ul>
                     <li>Cada miembro le expone al equipo</li>
                     <ul>
