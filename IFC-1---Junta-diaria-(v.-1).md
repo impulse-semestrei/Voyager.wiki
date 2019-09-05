@@ -1,5 +1,5 @@
 # Propósito
--Revisar estado del proyecto.
+-Revisar estado del proyecto.<br>
 -Coordinar día de trabajo.
 -Corregir desviaciones del plan.
 
