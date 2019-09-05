@@ -84,7 +84,9 @@
                 4. Documentación
             </td>
             <td>
-                Actualizar documento de riesgos
+                <ul>
+                    <li>Actualizar documento de riesgos</li>
+                </ul>
             </td>
             <td>
                 Rol PA
