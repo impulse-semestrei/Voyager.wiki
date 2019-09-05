@@ -80,22 +80,6 @@
         </tr>
         <tr>
             <td>
-                3) Actualizar progreso
-            </td>
-            <td>
-                Contenido de criterios de paso
-                <ul>
-                    <li>Actualizar "To Do List"</li>
-                    <li>Revisar riesgos</li>
-                    <li>Actualizar Burndown Chart(T.L y P.O)</li>
-                </ul>
-            </td>
-            <td>
-                Rol PA
-            </td>
-        </tr>
-        <tr>
-            <td>
                 4) Cierre de la junta
             </td>
             <td>
