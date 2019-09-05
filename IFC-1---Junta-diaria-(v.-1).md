@@ -1,8 +1,15 @@
 # Propósito
-* Aquí va el propósito del proceso
+-Revisar estado del proyecto.
+-Coordinar día de trabajo.
+-Corregir desviaciones del plan.
 
 # Criterios de entrada
-* Aquí van los criterios del proceso
+-Todos los Team Members deber ser puntuales.
+-El "To Do List" debe estar actualizado.
+-Timelogs deben estar actualizados.
+-El equipo debe estar en un mismo lugar.
+-Debe ser la primer actividad programada del día.
+-Materiales (Pizarrón, Computadora, etc.)
 
 # Tabla de especificación
 <table>
