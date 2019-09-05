@@ -28,7 +28,7 @@
                 1. Confirmación del Riesgo
             </td>
             <td>
-                <ol>
+                <ul>
                     <li>Evaluar evidencias del posible riesgo.</li>
                     <li>Investigar situaciones similares.</li>
                     <li>
@@ -38,7 +38,7 @@
                             <li>Describir y nombrar riesgo</li>
                         </ul>
                     </li>
-                </ol>
+                </ul>
             </td>
             <td>
                 Rol PA
@@ -49,11 +49,11 @@
                 2. Evaluación del Impacto
             </td>
             <td>
-                <ol>
+                <ul>
                     <li>Ver posibles Escenarios</li>
                     <li>Identificar Afectados</li>
                     <li>Identificar Consecuencias</li>
-                </ol>
+                </ul>
             </td>
             <td>
                 Rol PA
@@ -64,7 +64,7 @@
                 3. Acciones a Realizar
             </td>
             <td>
-                <ol>
+                <ul>
                     <li>Identificar áreas de oportunidad.</li>
                     <li>Crear acciones.
                         <ul>
@@ -73,7 +73,7 @@
                         </ul>
                     </li>
                     <li>Evaluar impacto de acciones</li>
-                </ol> 
+                </ul> 
             </td>
             <td>
                 Rol PA
