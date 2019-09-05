@@ -94,4 +94,6 @@
 </table>
 
 # Resultado
-* Aquí va el resultado del proceso
+- Minuta
+- "To Do List" 
+- Burndown Chart actualizado
