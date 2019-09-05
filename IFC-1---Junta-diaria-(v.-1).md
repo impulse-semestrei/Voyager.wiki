@@ -29,12 +29,81 @@
     <tbody>
         <tr>
             <td>
-                Número de paso
+                1) Revisar estado del proyecto
             </td>
             <td>
                 Contenido de criterios de paso
                 <ul>
-                    <li>Puedes incluir bullets points</li>
+                    <li>Revisar Timelog y Burndown Chart Individual</li>
+                    <li>Preparar presentación de Stand Up (5 min Max.)</li>
+                    <li>Iniciar cronómetro y abrir minuta</li>
+                </ul>
+            </td>
+            <td>
+                Rol PA
+            </td>
+        </tr>
+        <tr>
+            <td>
+                2) "Stand Up" de progreso individual
+            </td>
+            <td>
+                Contenido de criterios de paso
+                <ul>
+                    <li>Cada miembro le expone al equipo</li>
+                    <ul>
+                      <li>-¿Que hice ayer?</li>
+                      <li>-¿Que voy a hacer hoy?</li>
+                      <li>-¿Hay un obstáculo?</li>
+                    </ul>
+                </ul>
+            </td>
+            <td>
+                Rol PA
+            </td>
+        </tr>
+        <tr>
+            <td>
+                3) Actualizar progreso
+            </td>
+            <td>
+                Contenido de criterios de paso
+                <ul>
+                    <li>Actualizar "To Do List"</li>
+                    <li>Revisar riesgos</li>
+                    <li>Actualizar Burndown Chart(T.L y P.O)</li>
+                </ul>
+            </td>
+            <td>
+                Rol PA
+            </td>
+        </tr>
+        <tr>
+            <td>
+                3) Actualizar progreso
+            </td>
+            <td>
+                Contenido de criterios de paso
+                <ul>
+                    <li>Actualizar "To Do List"</li>
+                    <li>Revisar riesgos</li>
+                    <li>Actualizar Burndown Chart(T.L y P.O)</li>
+                </ul>
+            </td>
+            <td>
+                Rol PA
+            </td>
+        </tr>
+        <tr>
+            <td>
+                4) Cierre de la junta
+            </td>
+            <td>
+                Contenido de criterios de paso
+                <ul>
+                    <li>Conclusión final (30 seg)</li>
+                    <li>Felicitar/Corregir (T.L)</li>
+                    <li>Detener cronómetro</li>
                 </ul>
             </td>
             <td>
