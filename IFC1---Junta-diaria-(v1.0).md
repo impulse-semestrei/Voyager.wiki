@@ -29,7 +29,7 @@
     <tbody>
         <tr>
             <td>
-                1) Revisar estado del proyecto
+                1.- Revisar estado del proyecto
             </td>
             <td>
                 <ul>
@@ -39,12 +39,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                2) "Stand Up" de progreso individual
+                2.- "Stand Up" de progreso individual
             </td>
             <td>
                 <ul>
@@ -57,12 +57,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                3) Actualizar progreso
+                3.- Actualizar progreso
             </td>
             <td>
                 <ul>
@@ -72,12 +72,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                4) Cierre de la junta
+                4.- Cierre de la junta
             </td>
             <td>
                 <ul>
@@ -87,7 +87,7 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
     </tbody>
