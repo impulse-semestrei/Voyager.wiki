@@ -12,7 +12,7 @@
     <thead>
         <tr>
             <td>
-                <h3>Fases</h3>
+                <h3>Fase</h3>
             </td>
             <td>
                 <h3>Pasos</h3>
@@ -25,7 +25,7 @@
     <tbody>
         <tr>
             <td>
-                1. Confirmación del Riesgo
+                1.- Confirmación del Riesgo
             </td>
             <td>
                 <ul>
@@ -41,12 +41,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                2. Evaluación del Impacto
+                2.- Evaluación del Impacto
             </td>
             <td>
                 <ul>
@@ -56,12 +56,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                3. Acciones a Realizar
+                3.- Acciones a Realizar
             </td>
             <td>
                 <ul>
@@ -76,12 +76,12 @@
                 </ul> 
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                4. Documentación
+                4.- Documentación
             </td>
             <td>
                 <ul>
@@ -89,7 +89,7 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
     </tbody>
