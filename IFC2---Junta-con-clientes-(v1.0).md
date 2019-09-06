@@ -35,7 +35,7 @@
     <tbody>
         <tr>
             <td>
-                1. Introducción
+                1.- Introducción
             </td>
             <td>
                 <ul>
@@ -47,12 +47,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                2. Estado del proyecto *
+                2.- Estado del proyecto *
             </td>
             <td>
                 <ul>
@@ -63,12 +63,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                3. Recopilación de información
+                3.- Recopilación de información
             </td>
             <td>
                 <ul>
@@ -78,12 +78,12 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
         <tr>
             <td>
-                4. Recapitulación y Compromisos (Cierre)
+                4.- Recapitulación y Compromisos (Cierre)
             </td>
             <td>
                 <ul>
@@ -96,7 +96,7 @@
                 </ul>
             </td>
             <td>
-                Rol PA
+                Vacío
             </td>
         </tr>
     </tbody>
