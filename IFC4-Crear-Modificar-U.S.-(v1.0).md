@@ -8,7 +8,7 @@
     <li>El cliente solicitó un cambio viable.</li>
     <li>Al menos 3 TM del proyecto lo consideraron indispensable.</li>
     <li>Un cambio importante en las reglas de negocio.</li>
-    </ul><br>
+    </ul>
 - Materiales para tomar notas.<br>
 - Tener backlog presente y actualizado.<br>
 - Todos los involucrados deben estar presentes (de preferencia todo el equipo).<br>
