@@ -76,7 +76,7 @@
                 </ul>
             </td>
             <td>
-                Rol P.A (Si no hay poner Vacío)
+                Vacío
             </td>
         </tr>
     </tbody>
