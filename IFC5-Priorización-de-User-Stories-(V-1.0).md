@@ -47,12 +47,43 @@
                        <ul>
                          <li>¿Qué tan importante es la user storie para el cliente?</li>
                          <li>¿Qué tan difícil es de implementar?</li>
-                         <li>¿Qué tantas dependecias a otras user stories tiene?</li>
+                         <li>Checar dependencias en base a:
+                                <ul>
+                                     <li>1.- ¿Qué tantas otras user stories dependen de esta?</li>
+                                     <li>2.- ¿Qué tantas dependecias a otras user stories tiene?</li>
+                                </ul>
+                         </li>
                          <li>¿Qué tanto se va a usar?</li>
                          <li>¿Qué pasa si no está disponible?</li>
-criterios de puntaje para cada pregunta
-                       <ul>
+                       </ul>
+                    <li>Los criterios de puntaje para cada pregunta se valorarán del 0 al 1 y para cada user storie se 
+sumarán los puntajes para obtener un valor de prioridad final</li>
+                    <li>Para calcular los puntajes se tomarán los siguientes criterios:
+                        <ul>
+                            <li>Pregunta con respuesta sí o no (y variantes): 
+                                <ul>
+                                   <li>Sí: 1 punto</li>
+                                   <li>No: 0 puntos</li>
+                                </ul>
+                            </li>
+                            <li>Para preguntas de respuestas que no son de sí o no, se tomará como base la opinión de los PO's</li>
+                        </ul>
                     </li>
+                    </li>
+                </ul>
+            </td>
+            <td>
+                 Vacío
+            </td>
+        </tr>
+        <tr>
+            <td>
+                3.- Reacomodo
+            </td>
+            <td>
+                <ul>
+                    <li>Con el valor de prioridad final obtenido en la fase de análisis, se procederá a reacomodar la lista de prioridades de user stories de mayor a menor</li>
+                    <li>Si dos user stories tienen el mismo puntaje, se tomará como de mayor relevancia la que tenga mayor puntaje obtenido en la preguntas de dependencias</li>
                 </ul>
             </td>
             <td>
