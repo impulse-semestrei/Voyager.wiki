@@ -1,7 +1,7 @@
 ﻿# Propósito
 * Identificar dependencias entre user stories para saber cuáles implementar primero
 * Identificar el trabajo que se tiene que hacer por iteración
-* Calcular la cantidad de esfuerzo que tomaría la implementación de cada user storie
+* Calcular la cantidad de esfuerzo que tomaría la implementación de cada user story
 
 # Criterios de entrada
 * Lista de user stories
@@ -43,9 +43,9 @@
             </td>
             <td>
                 <ul>
-                    <li>Usando la herramienta de valoración responder a las siguientes preguntas para cada user storie
+                    <li>Usando la herramienta de valoración responder a las siguientes preguntas para cada user story
                        <ul>
-                         <li>¿Qué tan importante es la user storie para el cliente?</li>
+                         <li>¿Qué tan importante es la user story para el cliente?</li>
                          <li>¿Qué tan difícil es de implementar?</li>
                          <li>Checar dependencias en base a:
                                 <ul>
@@ -56,7 +56,8 @@
                          <li>¿Qué tanto se va a usar?</li>
                          <li>¿Qué pasa si no está disponible?</li>
                        </ul>
-                    <li>Los criterios de puntaje para cada pregunta se valorarán del 0 al 1 y para cada user storie se 
+                    </li>
+                    <li>Los criterios de puntaje para cada pregunta se valorarán del 0 al 1 y para cada user story se 
 sumarán los puntajes para obtener un valor de prioridad final</li>
                     <li>Para calcular los puntajes se tomarán los siguientes criterios:
                         <ul>
@@ -68,7 +69,6 @@ sumarán los puntajes para obtener un valor de prioridad final</li>
                             </li>
                             <li>Para preguntas de respuestas que no son de sí o no, se tomará como base la opinión de los PO's</li>
                         </ul>
-                    </li>
                     </li>
                 </ul>
             </td>
