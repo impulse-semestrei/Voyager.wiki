@@ -94,4 +94,4 @@ sumarán los puntajes para obtener un valor de prioridad final</li>
 </table>
 
 # Resultado
-* Aquí va el resultado del proceso
+* Lista de user stories ordenadas por prioridad
