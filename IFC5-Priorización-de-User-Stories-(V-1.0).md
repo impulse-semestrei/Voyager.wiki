@@ -7,6 +7,7 @@
 * Lista de user stories
 * Valor por parte del cliente a módulos del sistema
 * Los P.O's tienes que estar presentes
+* Herramientas que ayuden a la priorización de las user stories, como calculadora y pizarrón
 
 # Tabla de especificación
 <table>
@@ -26,11 +27,18 @@
     <tbody>
         <tr>
             <td>
-                1.- Identificar herramienta de valoración
+                1.- Preparación
             </td>
             <td>
                 <ul>
-                    <li>Cada uno de los involucrados tendrá que exponer la herramienta de valoración a usar y explicar porqué es la mejor opción</li>
+                    <li>Revisar documentación que pueda ayudar a un mejor entendimiento del sistema
+                       <ul>
+                         <li>Diagramas</li>
+                         <li>Reglas de negocio</li>
+                         <li>Visión del proyecto que tiene el cliente</li>
+                         <li>etc.</li>
+                       </ul>
+                    </li>
                 </ul>
             </td>
             <td>
@@ -83,7 +91,8 @@ sumarán los puntajes para obtener un valor de prioridad final</li>
             <td>
                 <ul>
                     <li>Con el valor de prioridad final obtenido en la fase de análisis, se procederá a reacomodar la lista de prioridades de user stories de mayor a menor</li>
-                    <li>Si dos user stories tienen el mismo puntaje, se tomará como de mayor relevancia la que tenga mayor puntaje obtenido en la preguntas de dependencias</li>
+                    <li>Si dos user stories tienen el mismo puntaje, se tomará como de mayor relevancia la que se ocupe para desbloquear más user stories</li>
+                    <li>Si una user story tiene un puntaje alto de prioridad pero se ocupa otra para poderse realizar, la otra user story tendrá por ende que priorizarse primero para poder desbloquear la de mayor puntaje</li>
                 </ul>
             </td>
             <td>
