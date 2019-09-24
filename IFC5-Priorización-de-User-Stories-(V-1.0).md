@@ -63,6 +63,7 @@
                          </li>
                          <li>¿Qué tanto se va a usar?</li>
                          <li>¿Qué pasa si no está disponible?</li>
+                         <li>¿Cuáles tienen más riesgo técnico?</li>
                        </ul>
                     </li>
                     <li>Los criterios de puntaje para cada pregunta se valorarán del 0 al 1 y para cada user story se 
