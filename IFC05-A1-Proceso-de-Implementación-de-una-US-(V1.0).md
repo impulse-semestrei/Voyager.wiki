@@ -28,9 +28,9 @@
             </td>
             <td>
                 <ul>
-                    <li>Desarrollo de Front-End [Link a la Guía](https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.jg02tm9798nx)</li>
-                    <li>Pruebas de usabilidad [Link a la Guía](https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.d75q0f1fdkfl)</li>
-                    <li>Revisión de Código Front-End [Link a la Guía](https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.yzi517bdda9q) </li>
+                    <li>Desarrollo de Front-End <a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.jg02tm9798nx">Link a la Guía</a></li>
+                    <li>Pruebas de usabilidad <a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.d75q0f1fdkfl">Link a la Guía</a></li>
+                    <li>Revisión de Código Front-End <a href="https://docs.google.com/document/d/1u8EwO1gVcBUiDmXpgr-7abOfZaaYP_0yuvzIDOloLWk/edit#bookmark=id.yzi517bdda9q">Link a la Guía</a></li>
                 </ul>
             </td>
             <td>
