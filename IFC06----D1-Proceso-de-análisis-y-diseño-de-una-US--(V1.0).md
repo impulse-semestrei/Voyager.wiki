@@ -31,6 +31,7 @@
             <td>
                 <ul>
                     <li>Realizar lluvia de modelos (<a href="https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit#bookmark=id.16f9zgzdox79">Guía para lluvia de modelos)</li>
+                    <li>Documentar fotografías de modelos realizados (de ser posible adjuntar dentro de documentos de análisis correspondientes).</li>
                     <li>Definir los criterios de aceptación (<a href="https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit#bookmark=id.vqua50z1j150"> Guía para definir criterios de aceptación)</li>
                     <li>Verificar y validar el trabajo realizado (<a href="https://docs.google.com/document/d/1DYuWRGrwwrE8kDSLC97sgDQJ-anWK3w72tnk2lmTI2g/edit#bookmark=id.dq90xl19ph57">Guía para verificar y validar)</li>
                 </ul>
