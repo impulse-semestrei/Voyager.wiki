@@ -32,7 +32,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                N/A
             </td>
         </tr>
     </tbody>
