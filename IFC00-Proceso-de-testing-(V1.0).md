@@ -29,11 +29,11 @@
             </td>
             <td>
                 <ul>
-                     <li>Realizar pruebas unitarias (Seguir guía)</li>
-		     <li>Realizar pruebas de regresión (Seguir guía)</li>
-		     <li>Realizar pruebas de seguridad (Seguir guía)</li>
-		     <li>Realizar análisis estático (Seguir guía)</li>
-		     <li>Realizar pull request a Develop (Seguir proceso)</li>
+                     <li>Realizar pruebas unitarias [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+		     <li>Realizar pruebas de regresión [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+		     <li>Realizar pruebas de seguridad [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+		     <li>Realizar análisis estático [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+		     <li>Realizar pull request a Develop [(Proceso Pull Request)](https://github.com/impulse-semestrei/IMPULSE/wiki/DEP25-Uso-de-git-para-hacer-peticiones-de-cambios-(V1.0))</li>
                 </ul>
             </td>
             <td>
@@ -48,8 +48,8 @@
                 <ul>
                      <li>Una vez integrado a Develop, realizar las siguientes pruebas:</li>
 		     <ul>
-                          <li>Regresión (Seguir guía)</li>
-			  <li>Seguridad (Seguir guía)</li>
+                          <li>Regresión [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+			  <li>Seguridad [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
                      </ul>
                 </ul>
             </td>
@@ -65,8 +65,8 @@
                 <ul>
                      <li>En conjunto con el cliente realizar:</li>
 		     <ul>
-                          <li>Pruebas de usabilidad (Seguir guía)</li>
-			  <li>Pruebas de aceptación (Seguir guía)</li>
+                          <li>Pruebas de usabilidad [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+			  <li>Pruebas de aceptación [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
                      </ul>
                 </ul>
             </td>
