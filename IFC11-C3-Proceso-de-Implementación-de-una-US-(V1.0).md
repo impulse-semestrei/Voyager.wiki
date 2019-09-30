@@ -46,7 +46,8 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                VER 1.1, VER 1.2, VER 1.3, VER 2.1, VER 2.2, VER 3.1
+
             </td>
         </tr>
         <tr>
@@ -59,7 +60,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                CM 2.1, CM 3.1
             </td>
         </tr>
         <tr>
@@ -72,7 +73,7 @@
                 </ul>
             </td>
             <td>
-                Pendiente
+                VER 1.1, VER 1.2, VER 1.3, VER 2.1, VER 2.2, VER 3.1
             </td>
         </tr>
     </tbody>
