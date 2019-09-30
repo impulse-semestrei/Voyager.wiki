@@ -29,11 +29,11 @@
             </td>
             <td>
                 <ul>
-                     <li>Realizar pruebas unitarias [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
-		     <li>Realizar pruebas de regresión [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
-		     <li>Realizar pruebas de seguridad [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
-		     <li>Realizar análisis estático [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
-		     <li>Realizar pull request a Develop [(Proceso Pull Request)](https://github.com/impulse-semestrei/IMPULSE/wiki/DEP25-Uso-de-git-para-hacer-peticiones-de-cambios-(V1.0))</li>
+                     <li>Realizar pruebas unitarias (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
+		     <li>Realizar pruebas de regresión (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
+		     <li>Realizar pruebas de seguridad (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
+		     <li>Realizar análisis estático (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
+		     <li>Realizar pull request a Develop (<a href="https://github.com/impulse-semestrei/IMPULSE/wiki/DEP25-Uso-de-git-para-hacer-peticiones-de-cambios-(V1.0)">Proceso de Pull Request)</li>
                 </ul>
             </td>
             <td>
@@ -48,8 +48,8 @@
                 <ul>
                      <li>Una vez integrado a Develop, realizar las siguientes pruebas:</li>
 		     <ul>
-                          <li>Regresión [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
-			  <li>Seguridad [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+                          <li>Regresión (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
+			  <li>Seguridad (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
                      </ul>
                 </ul>
             </td>
@@ -65,8 +65,8 @@
                 <ul>
                      <li>En conjunto con el cliente realizar:</li>
 		     <ul>
-                          <li>Pruebas de usabilidad [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
-			  <li>Pruebas de aceptación [(Guía de Testing)](https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing)</li>
+                          <li>Pruebas de usabilidad (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
+			  <li>Pruebas de aceptación (<a href="https://docs.google.com/document/d/1eEnn6cBLEWifR0ao0WW4geenvo1dE6Sz1JzpbophxIk/edit?usp=sharing">Guía de Testing)</li>
                      </ul>
                 </ul>
             </td>
